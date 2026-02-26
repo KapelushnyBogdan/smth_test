@@ -1,0 +1,38 @@
+# AI Agent Permissions Configuration
+
+# Folders AI can read from
+read_permissions:
+  - config/
+  - functions/
+  - templates/
+  - utils/
+  - tests/
+
+# Folders AI can write to
+write_permissions:
+  - tests/scenarios/
+  - tests/matrices/
+
+# Files AI should NOT modify
+protected_files:
+  - config/db_config.py
+  - config/api_config.py
+  - config/services_config.py
+  - functions/*.py
+  - utils/*.py
+  - setup.sh
+  - setup.bat
+  - requirements.txt
+
+# AI capabilities
+capabilities:
+  - Generate test scenarios from natural language
+  - Generate test matrices from test data
+  - Invoke developer-written functions
+  - Create detailed payloads from tester input
+  - Check API responses
+  - Verify database state
+
+# ---
+# Update log:
+# - 2026-02-26 22:18
